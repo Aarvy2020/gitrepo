@@ -1,4 +1,9 @@
 
+# How Professional DevOps Engineers Actually Set Up GitHub Repositories
+https://www.youtube.com/watch?v=fz2m8RapOAA
+
+# =================================================================
+
 # Three-Tier App on EKS with a DevSecOps Pipeline
 
 [![CI](https://github.com/jaiswaladi246/three-tier-app-eks-gitops/actions/workflows/ci.yml/badge.svg)](https://github.com/jaiswaladi246/three-tier-app-eks-gitops/actions/workflows/ci.yml)
